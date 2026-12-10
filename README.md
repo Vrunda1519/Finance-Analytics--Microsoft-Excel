@@ -24,7 +24,7 @@ Microsoft Excel Finance Analytics project featuring AtliQ Hardwares Profit&Loss 
 
 8.Conditional formatting for financial performance comparison
 
-
+---
 
 **Key Financial Metrics**
 
@@ -36,7 +36,21 @@ Microsoft Excel Finance Analytics project featuring AtliQ Hardwares Profit&Loss 
 
 -  **Gross Margin % (GM%):** Gross Margin expressed as a percentage of Net Sales.
 
-  
+ ---
+  Reports Overview
+
+1. P&L Statement by Fiscal Year
+
+-  Analyzes financial performance across FY 2019, FY 2020, and FY 2021.
+
+-  Compares Net Sales, COGS, Gross Margin, and GM%.
+
+-  Includes FY 2021 vs FY 2020 percentage comparisons.
+
+-  Provides an overview of annual financial growth and profitability.
+
+View P&L Statement by Fiscal Year
+ 
   - **Purpose of sales analytics:** Evaluation of financial performance, support decision-making, and facilitate communication with stakeholders.
 
 - **Importance of analyzing Finance data:** Aid in benchmarking against industry peers and previous periods Foundation for budgeting and forecasting.

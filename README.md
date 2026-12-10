@@ -8,6 +8,7 @@ Microsoft Excel Finance Analytics project featuring AtliQ Hardwares Profit&Loss 
     3. Create Profit and Loss (P&L) reports by _[Months](https://github.com/Vrunda1519/Finance-Analytics--Microsoft-Excel/blob/main/P%26L%20Statement%20by%20Months.pdf)
 
 **Tools & Techniques Used**
+---
 1.Microsoft Excel
 
 2.PivotTables
@@ -24,9 +25,10 @@ Microsoft Excel Finance Analytics project featuring AtliQ Hardwares Profit&Loss 
 
 8.Conditional formatting for financial performance comparison
 
----
+
 
 **Key Financial Metrics**
+---
 
 -  **Net Sales:** Total revenue generated from sales.
 
@@ -36,9 +38,10 @@ Microsoft Excel Finance Analytics project featuring AtliQ Hardwares Profit&Loss 
 
 -  **Gross Margin % (GM%):** Gross Margin expressed as a percentage of Net Sales.
 
- ---
+ 
  
  Reports Overview
+ ---
 
 1. P&L Statement by Fiscal Year
 
@@ -50,8 +53,8 @@ Microsoft Excel Finance Analytics project featuring AtliQ Hardwares Profit&Loss 
 
 -  Provides an overview of annual financial growth and profitability.
 
-View P&L Statement by Fiscal Year
-
+-  View P&L Statement by Fiscal Year
+---
 
 2. P&L Statement by Markets
 
@@ -63,8 +66,8 @@ View P&L Statement by Fiscal Year
 
 -  Helps identify differences in market-level sales performance and profitability.
 
-View P&L Statement by Markets
-
+-  View P&L Statement by Markets
+---
 
 3. P&L Statement by Months
 
@@ -78,9 +81,24 @@ View P&L Statement by Markets
 
 -  Provides insights into changes in sales and profitability over time.
 
-View P&L Statement by Months
-
+-  View P&L Statement by Months
 ---
+
+
+Key Insights
+---
+-  Net Sales increased from 87.5M in FY 2019 to 598.9M in FY 2021.
+
+-  Gross Margin increased from 36.2M in FY 2019 to 218.2M in FY 2021.
+
+-  Gross Margin % decreased from 41.4% in FY 2019 to 36.4% in FY 2021, despite significant growth in Net Sales.
+
+-  India recorded the highest Net Sales among the listed markets in FY 2021, at USD 161.26M.
+
+-  New Zealand recorded the highest Gross Margin Percentage among the listed markets at 48.2%.
+
+-  Monthly sales comparisons highlight substantial year-over-year changes across different months.
+  ---
  
   - **Purpose of sales analytics:** Evaluation of financial performance, support decision-making, and facilitate communication with stakeholders.
 

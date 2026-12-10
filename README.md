@@ -37,7 +37,8 @@ Microsoft Excel Finance Analytics project featuring AtliQ Hardwares Profit&Loss 
 -  **Gross Margin % (GM%):** Gross Margin expressed as a percentage of Net Sales.
 
  ---
-  Reports Overview
+ 
+ Reports Overview
 
 1. P&L Statement by Fiscal Year
 
@@ -50,6 +51,36 @@ Microsoft Excel Finance Analytics project featuring AtliQ Hardwares Profit&Loss 
 -  Provides an overview of annual financial growth and profitability.
 
 View P&L Statement by Fiscal Year
+
+
+2. P&L Statement by Markets
+
+-  Analyzes financial performance across 23 markets for FY 2021.
+
+-  Compares Net Sales, COGS, Gross Margin, and GM%.
+
+-  Includes region and sub-zone filters.
+
+-  Helps identify differences in market-level sales performance and profitability.
+
+View P&L Statement by Markets
+
+
+3. P&L Statement by Months
+
+-  Analyzes monthly financial performance across FY 2019, FY 2020, and FY 2021.
+
+-  Compares monthly Net Sales, COGS, Gross Margin, and GM%.
+
+-  Includes monthly sales growth comparisons (FY 2021 vs FY 2020 and FY 2020 vs FY 2019).
+
+-  Organizes monthly performance by fiscal quarters.
+
+-  Provides insights into changes in sales and profitability over time.
+
+View P&L Statement by Months
+
+---
  
   - **Purpose of sales analytics:** Evaluation of financial performance, support decision-making, and facilitate communication with stakeholders.
 

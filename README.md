@@ -99,7 +99,19 @@ Key Insights
 
 -  Monthly sales comparisons highlight substantial year-over-year changes across different months.
   ---
- 
+  
+   Business Purpose
+
+-  Financial Performance Evaluation: Evaluate revenue, costs, and profitability across different fiscal periods and markets.
+
+-  Decision-Making: Support informed business decisions through financial performance analysis.
+
+-  Performance Benchmarking: Compare financial results across fiscal years and markets.
+
+-  Financial Planning: Provide a foundation for budgeting and forecasting.
+
+-  Stakeholder Communication: Present financial information through structured reports to support business discussions.
+---
   - **Purpose of sales analytics:** Evaluation of financial performance, support decision-making, and facilitate communication with stakeholders.
 
 - **Importance of analyzing Finance data:** Aid in benchmarking against industry peers and previous periods Foundation for budgeting and forecasting.

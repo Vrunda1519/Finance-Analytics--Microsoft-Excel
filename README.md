@@ -98,9 +98,10 @@ Key Insights
 -  New Zealand recorded the highest Gross Margin Percentage among the listed markets at 48.2%.
 
 -  Monthly sales comparisons highlight substantial year-over-year changes across different months.
-  ---
   
-   Business Purpose
+  
+ Business Purpose
+   ---
 
 -  Financial Performance Evaluation: Evaluate revenue, costs, and profitability across different fiscal periods and markets.
 
@@ -117,5 +118,13 @@ Key Insights
 - **Importance of analyzing Finance data:** Aid in benchmarking against industry peers and previous periods Foundation for budgeting and forecasting.
 
 - **Role of reports:** Align financial planning with strategic goals Instill confidence in the organization's financial outlook.
+
+
+---
+About This Project
+---
+This project is part of my Data Analytics portfolio and demonstrates my ability to analyze financial data, evaluate business performance, compare financial KPIs, and present meaningful business insights using Microsoft Excel.
+
+Note: Fiscal-year and monthly reports present values in INR, whereas the market report presents values in USD.
 
 
